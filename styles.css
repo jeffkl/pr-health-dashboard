@@ -341,14 +341,21 @@ details > .chart { margin-bottom: 1rem; }
 .lane-card[data-lane="needs-value-assessment"] { --card-accent: var(--violet); }
 .lane-card[data-lane="close-candidate-assessment"] { --card-accent: var(--ink); }
 .priority-queue { scroll-margin-top: 1rem; }
-.section-nav, .author-filters {
+.section-nav, .author-tabs {
   display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 1rem 0;
 }
-.author-filters a {
-  padding: .5rem .75rem; border: 1px solid var(--line-strong); border-radius: var(--radius);
-  text-decoration: none; background: var(--paper);
+.author-tabs { gap: 0; border-bottom: 1px solid var(--line-strong); }
+.author-tabs button {
+  padding: .65rem 1rem; border: 0; border-bottom: 3px solid transparent;
+  color: var(--body); background: transparent; font: inherit; cursor: pointer;
 }
-.author-filters a[aria-current="true"] { color: #fff; background: var(--npm-red-dark); }
+.author-tabs button:hover { background: var(--npm-red-soft); }
+.author-tabs button[aria-selected="true"] {
+  color: var(--npm-red-dark); border-bottom-color: var(--npm-red); font-weight: 750;
+}
+.author-tabs button:focus-visible, [role="tabpanel"]:focus-visible {
+  outline: 3px solid var(--npm-red); outline-offset: 3px;
+}
 .section-link { color: inherit; text-decoration: none; }
 .section-link:hover { text-decoration: underline; }
 [id] { scroll-margin-top: 1rem; }
