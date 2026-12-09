@@ -341,6 +341,18 @@ details > .chart { margin-bottom: 1rem; }
 .lane-card[data-lane="needs-value-assessment"] { --card-accent: var(--violet); }
 .lane-card[data-lane="close-candidate-assessment"] { --card-accent: var(--ink); }
 .priority-queue { scroll-margin-top: 1rem; }
+.section-nav, .author-filters {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin: 1rem 0;
+}
+.author-filters a {
+  padding: .5rem .75rem; border: 1px solid var(--line-strong); border-radius: var(--radius);
+  text-decoration: none; background: var(--paper);
+}
+.author-filters a[aria-current="true"] { color: #fff; background: var(--npm-red-dark); }
+.section-link { color: inherit; text-decoration: none; }
+.section-link:hover { text-decoration: underline; }
+[id] { scroll-margin-top: 1rem; }
+[hidden] { display: none !important; }
 .priority-queue::before {
   content: "";
   display: block;
